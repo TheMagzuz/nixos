@@ -3,6 +3,7 @@ _: {
     ./gpu.nix
     ./hardware-configuration.nix
     ../../modules/podman.nix
+    ../../modules/bootvine.nix
   ];
   networking.hostName = "vulpes";
   powerManagement.enable = true;
