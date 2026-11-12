@@ -9,6 +9,7 @@
     plugins = with pkgs.nushellPlugins; [
       query
     ];
+    loadSessionVariables = true;
     settings = {
       buffer_editor = "nvim";
       edit_mode = "vi";

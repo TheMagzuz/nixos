@@ -15,7 +15,7 @@
     pinentry.package = pkgs.pinentry-gnome3;
   };
   # required for pinentry-gnome3
-  home.packages = [pkgs.gcr];
+  home.packages = [pkgs.gcr_4];
 
   programs.git.signing = {
     format = "openpgp";

@@ -80,7 +80,7 @@
     zotero
     file
     sxiv
-    codeberg-cli
+    forgejo-cli
     bacon
     # feishins version of electron is currently marked as insecure
     # feishin

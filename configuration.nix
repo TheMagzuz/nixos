@@ -56,9 +56,9 @@
     options = "--delete-older-than 14d";
   };
 
-  # Make obsidian work
   nixpkgs.config.permittedInsecurePackages = [
-    "electron-25.9.0"
+    # dependency of zotero as of 2026-11-12
+    "firefox-esr-140-bin-unwrapped-140.17.0esr"
   ];
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.magz = {

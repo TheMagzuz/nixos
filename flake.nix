@@ -41,8 +41,8 @@
           inputs.sops-nix.nixosModules.sops
         ];
         homeModules = [
-          inputs.sops-nix.homeManagerModules.sops
-          inputs.nvf.homeManagerModules.default
+          inputs.sops-nix.homeModules.sops
+          inputs.nvf.homeModules.default
           inputs.nix-index-database.homeModules.default
         ];
         specialArgs = {};
