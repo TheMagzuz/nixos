@@ -147,10 +147,12 @@
   programs.rofi = {
     enable = true;
     theme = ./config/dracula.rasi;
-    terminal = "kitty";
-    extraConfig = {
-      modes = "drun,run";
-      sidebar-mode = true;
+    settings = {
+      terminal = "kitty";
+      extraConfig = {
+        modes = "drun,run";
+        sidebar-mode = true;
+      };
     };
   };
 
