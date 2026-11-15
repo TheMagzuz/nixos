@@ -104,6 +104,7 @@
 
   services.xserver = {
     enable = true;
+    enableTearFree = true;
     windowManager.i3.enable = true;
 
     # Configure keymap in X11
