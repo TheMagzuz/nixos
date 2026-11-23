@@ -9,7 +9,6 @@
       settings = {
         user = {
           name = "magz";
-          email = "magz@noreply.codeberg.org";
         };
         revset-aliases = {
           "closest_pushable(to)" = {
