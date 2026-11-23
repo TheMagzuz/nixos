@@ -41,6 +41,7 @@
           backend = "gpg";
           key = "0x465204693EB08329";
         };
+        ui."default-command" = "log";
       };
     };
     delta.enableJujutsuIntegration = true;
