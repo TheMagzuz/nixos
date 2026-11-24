@@ -15,6 +15,7 @@
     ../../modules/home/devenv.nix
     ../../modules/home/jujutsu.nix
     ../../modules/home/comma.nix
+    ../../modules/home/sccache.nix
   ];
   home.username = "magz";
   home.homeDirectory = "/home/magz";
