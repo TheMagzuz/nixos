@@ -17,6 +17,7 @@
     ./snacks.nix
     ./teamtype.nix
     ./obsidian.nix
+    ./uiua.nix
   ];
   programs.nvf = {
     enable = true;
