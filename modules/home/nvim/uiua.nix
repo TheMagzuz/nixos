@@ -4,8 +4,8 @@
   ...
 }: {
   programs.nvf.settings.vim = {
-    extraPlugins = {
-      uiua = {
+    lazy.plugins = {
+      "uiua.vim" = {
         package = pkgs.vimUtils.buildVimPlugin {
           pname = "uiua.vim";
           version = "0-unstable-2026-01-29";
@@ -16,8 +16,13 @@
             hash = "sha256-ppTyUS1MZbmZavluI61SsnbzyMrZNEpjVpPrunFFK84=";
           };
         };
+        ft = ["uiua"];
+        after = ''
+          vim.g.uiua_format_on_save = false
+        '';
       };
     };
+    filetype.extension.ua = "uiua";
     lsp.servers.uiua = {
       cmd = lib.mkDefault ["uiua" "lsp"];
       filetypes = ["uiua"];
